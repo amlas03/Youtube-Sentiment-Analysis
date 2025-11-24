@@ -1,55 +1,55 @@
-# ��� YouTube Sentiment Analysis System
+# 💬 Système d'Analyse de Sentiments YouTube
 
-> A complete MLOps pipeline for real-time sentiment analysis of YouTube comments
+> Pipeline MLOps complet pour l'analyse automatique des sentiments dans les commentaires YouTube
 
-**Developed by:** [Ton nom] | ENSAM Rabat - INDIA 2026  
-**Context:** Cloud Computing & Virtualization - TP3
+**Développé par:** Salma AMAL | ENSAM Rabat - INDIA 2026  
+**Cadre:** Cloud Computing & Virtualisation - TP3
 
-## ��� Project Overview
+## 🎯 Vue d'Ensemble du Projet
 
-[ICI : Explique le problème avec TES mots - pourquoi c'est utile pour les créateurs de contenu]
+Ce projet permet aux créateurs de contenu YouTube de comprendre rapidement l'opinion de leur audience. Au lieu de lire manuellement des centaines de commentaires, le système les analyse automatiquement et identifie les sentiments exprimés (positifs, négatifs ou neutres). Cela aide les YouTubeurs à mesurer la réception de leurs vidéos et à adapter leur contenu en conséquence.
 
-## ���️ Architecture
+## 🏗️ Architecture du Système
 ```
-Frontend (Chrome Extension) → FastAPI Backend → ML Model (TF-IDF + LR) → Results
+Extension Chrome (Interface) → API FastAPI → Modèle ML (TF-IDF + Régression) → Résultats
                                     ↓
-                          Deployed on Hugging Face Spaces (Docker)
+                    Déploiement sur Hugging Face Spaces via Docker
 ```
 
-## ���️ Tech Stack
+## 🛠️ Stack Technique
 
-- **ML/NLP:** scikit-learn, NLTK, TF-IDF
-- **Backend:** FastAPI, Python 3.10+
-- **Frontend:** JavaScript, Chrome Extension API
-- **Deployment:** Docker, Hugging Face Spaces
-- **Version Control:** Git
+- **Machine Learning:** scikit-learn, NLTK, TF-IDF (vectorisation)
+- **API Backend:** FastAPI, Python 3.10+
+- **Interface Utilisateur:** JavaScript, API Chrome Extension
+- **Infrastructure:** Docker, Hugging Face Spaces
+- **Gestion de code:** Git
 
-## ��� Model Performance
+## 📊 Performances du Modèle
 
-[Tu complèteras ça plus tard avec tes vrais résultats]
+[Section à compléter avec vos résultats finaux après entraînement]
 
-## ��� Quick Start
+## 🚀 Installation & Utilisation
 
-[Instructions d'installation - tu les écriras une fois le projet terminé]
+[Instructions détaillées à rédiger une fois le développement terminé]
 
-## ��� Project Structure
+## 📁 Organisation du Projet
 ```
 youtube-sentiment-analysis/
-├── data/              # Dataset (raw & processed)
-├── models/            # Trained models
-├── src/               # Source code
-├── chrome-extension/  # Frontend
-├── logs/              # Application logs
-└── Dockerfile         # Container configuration
+├── data/              # Données brutes et traitées
+├── models/            # Modèles entraînés (.pkl)
+├── src/               # Code source Python
+├── chrome-extension/  # Interface utilisateur
+├── logs/              # Fichiers de logs
+└── Dockerfile         # Configuration Docker
 ```
 
-## ��� Key Features
+## ✨ Fonctionnalités Principales
 
-[Liste ce qui rend TON projet unique - on verra ça ensemble au fur et à mesure]
+[Liste des fonctionnalités uniques de votre implémentation - à définir pendant le développement]
 
-## ��� License
+## 📜 Licence
 
-MIT License
+Licence MIT
 
 ---
-**Contact:** alaouinada49@gmail.com
+**Contact:** amalsalma8823@gmail.com

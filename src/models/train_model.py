@@ -11,7 +11,7 @@ from sklearn.metrics import classification_report, confusion_matrix, accuracy_sc
 import time
 
 # Paths
-PROCESSED_DATA_PATH = Path("data/processed/reddit_clean.csv")
+PROCESSED_DATA_PATH = Path("C:/Users/mabrchaouen/Desktop/-youtube-sentiment-analysis/src/data/data/processed/reddit_clean.csv")
 MODELS_DIR = Path("models")
 VECTORIZER_PATH = MODELS_DIR / "tfidf_vectorizer.joblib"
 MODEL_PATH = MODELS_DIR / "sentiment_model.joblib"

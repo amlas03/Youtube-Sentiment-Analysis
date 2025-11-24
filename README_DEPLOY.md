@@ -1,26 +1,26 @@
 ---
-title: YouTube Sentiment Analysis API
-emoji: ���
-colorFrom: red
-colorTo: blue
+title: Analyseur de Sentiments YouTube
+emoji: 💬
+colorFrom: purple
+colorTo: pink
 sdk: docker
 pinned: false
 ---
 
-# YouTube Sentiment Analysis API
+# Analyseur de Sentiments YouTube - API
 
-Real-time sentiment analysis API for YouTube comments using Machine Learning.
+Service d'analyse de sentiments en temps réel pour commentaires YouTube basé sur l'apprentissage automatique.
 
-## Endpoints
+## Points d'accès API
 
-- `GET /health` - Check API health
-- `POST /predict_batch` - Analyze sentiment of multiple comments
+- `GET /health` - Vérifier l'état du service
+- `POST /predict_batch` - Analyser les sentiments de plusieurs commentaires
 
-## Tech Stack
+## Technologies utilisées
 
-- FastAPI
-- scikit-learn
-- TF-IDF + Logistic Regression
-- Docker
+- FastAPI (framework web)
+- scikit-learn (ML)
+- TF-IDF & Régression Logistique
+- Docker (conteneurisation)
 
-Developed by Nada Alaoui
+Créé par Salma AMAL

@@ -10,8 +10,8 @@ from pathlib import Path
 import time
 
 # Paths
-MODEL_PATH = Path("models/sentiment_model.joblib")
-VECTORIZER_PATH = Path("models/tfidf_vectorizer.joblib")
+MODEL_PATH = Path("C:/Users/mabrchaouen/Desktop/-youtube-sentiment-analysis/src/models/models/sentiment_model.joblib")
+VECTORIZER_PATH = Path("C:/Users/mabrchaouen/Desktop/-youtube-sentiment-analysis/src/models/models/tfidf_vectorizer.joblib")
 
 # Initialize FastAPI app
 app = FastAPI(
